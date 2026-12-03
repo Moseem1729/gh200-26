@@ -10,3 +10,5 @@ jobs:
         run: echo "Hello from Moseem"
       - name: checkout repo
         uses: actions/checkout@v6
+      - name: List files
+        run: ls -la
